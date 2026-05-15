@@ -1,5 +1,5 @@
 # Assessing_Algorithmic_Bias_in_Low_Resource_Setting
-Assessing Algorithmic Bias in Low Resource Settings: A SHAP Based Study on Adult Income and German Credit Data
+Assessing Algorithmic Bias in Low Resource Settings: A SHAP Based Study on Adult Income and Taiwan Credit Default Dataset
 
 This repository contains the implementation and experimental analysis for assessing algorithmic bias in machine learning models using SHAP (SHapley Additive exPlanations). The study focuses on low-resource environments where fairness risks are often amplified due to limited data quality, representation, and oversight.
 
@@ -11,7 +11,7 @@ Machine learning models can unintentionally encode and amplify societal biases. 
 - SHAP-based explainability
 - Benchmark datasets:
   - Adult Income
-  - German Credit
+  - Taiwan Credit Default
 
 The goal is to identify how sensitive attributes (e.g., sex) and proxy variables (e.g., marital status, relationship) influence predictions.
 
@@ -71,7 +71,7 @@ Explore causal fairness approaches
 📚 References
 Lundberg & Lee (2017) — SHAP
 Adult Income Dataset (UCI)
-German Credit Dataset
+Taiwan Credit Default Dataset
 
 👤 Author
 NWOKE VICTOR KELECHUKWU
